@@ -1,0 +1,9 @@
+[project]
+name = "tillroll"
+version = "1.0.0"
+description = "AI receipt and invoice bookkeeping demo"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
